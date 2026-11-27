@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    
+
+}
+.navbarlogo{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+}
+.navbarlist{
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27.5px;
+
+}
+.navbar-nav {
+    margin-left: auto !important; 
+    margin-right: 0 !important;
+}
+.HERO{
+    margin-top: 97px;
+}  
+
+.heroh2{
+    padding: 0 25px;
+    width: 88.3177vw;
+    font-size: 40px;
+}
+.herop{
+    
+    width: 88.3177vw;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 27.5px;
+}
+.heroimg{
+    max-width: 358px;
+    padding-left: 36px;
+    padding-right: 34px;
+}
+.herobutton{
+    width: 167px;
+    background-color: #8EADD5;
+    font-size: 16px;
+    line-height: 27.5px;
+}
+.section1{
+    margin-top: 120px !important;
+    padding: 0 24px ;
+}
+.sectionp{
+    margin-top: 120px;
+    font-size: 14px;
+    color: #667085;
+}
+.listlogo{
+    max-width: 380px;
+    height: 10.2380vh;
+}
+.section1img{
+    max-width: 375px;
+}
+.sectionpart1{
+    margin-top: 88px;
+}
+.section1h5{  
+    font-size: 32px !important;
+}
+.section1p1{ 
+    font-size: 14px;
+    line-height: 27.5px;
+}
+
+.section2{
+    margin-top: 120px;
+    padding: 0 24px;
+    .cardp{
+        font-size: 14px;
+        line-height: 27.5px;
+    }
+}
+.section2img{
+    max-width: 380px;
+}
+.section3{
+    margin-top: 120px;
+    padding: 0 24px;
+    .imgslider{
+        max-width: 129px;
+        height: auto;
+    }
+    .carousel-indicators{
+        position: absolute;
+        bottom: -40px;
+    }
+    .buttonslider{
+        width: 16px;
+        height: 16px;
+        border: 3px solid #8EADD5;
+        
+    }
+    .buttonslider:hover{
+        width: 24px;
+        height: 24px;
+        background: #8EADD5;
+
+    }
+    
+    
+    
+}
+.Footer{
+    margin-top: 128px;
+
+}
+ 
+@media screen and (min-width:992px) {
+    header{
+        padding-left: 13.0555% !important;
+        padding-right: 12.2222% !important;
+    }
+    
+    .navbar{
+        padding-top: 46px !important;
+    }
+    
+    .heroh2{
+        width: 37.5vw !important;
+        font-weight: 700 !important;
+        font-style: Bold !important;
+        font-size: 64px !important;
+        text-transform: capitalize !important;
+        text-align: start !important;
+}
+    .herop{
+        width: 36.4583vw !important;
+        font-weight: 400 !important;
+        font-style: Regular !important;
+        font-size: 18px !important;
+        line-height: 27.5px !important;
+        text-align: left !important;
+    }
+    .heroimg{
+        max-width: 450px !important;
+    }
+    
+    .sectionp{
+        font-weight: 300;
+        font-style: Light;
+        font-size: 16px;
+    }
+    .listlogo{
+    max-width: 63.5416vw;
+    height: 10.2380vh;
+}
+.listslogo{
+    padding: 0 263px;
+}
+.spotifylogo{
+    width: 140px !important;
+}
+.slacklogo{
+    width: 121px !important;
+}
+.dropboxlogo{
+    width: 163px !important;
+}
+.zoomlogo{
+    width: 98px !important;
+}
+.section1img{
+    max-width: 450px !important;
+}
+.sectionpart1{
+    margin-top: 136px;
+}
+}
+.section1h5{
+    font-size: 48px !important;
+}
+.section1p1{
+    font-size: 16px;
+}
+
+.section2{
+    margin-top: 136px;
+    padding: 0 13.0555vw;
+}
+.section2img{
+    max-width: 450px !important;
+}
+.section2{
+    .cardh5{
+        font-size: 48px;
+    }
+    .cardp{
+        font-size: 16px;
+    }
+}
+.section3{
+    margin-top: 136px;
+    padding: 0 13.0555vw;
+}
+.Footer{
+    margin-top: 136px;
+    padding: 23.7020vh 12.7083vw 0;
+
+}
+/* .footerdiminion{
+    padding: 23.7020vh 12.7083vw 0;
+} */
